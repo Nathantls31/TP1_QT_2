@@ -11,8 +11,11 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QLabel>
+#include <QtWidgets/QLineEdit>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QMenuBar>
+#include <QtWidgets/QPushButton>
 #include <QtWidgets/QStatusBar>
 #include <QtWidgets/QWidget>
 
@@ -22,6 +25,9 @@ class Ui_MainWindow
 {
 public:
     QWidget *centralwidget;
+    QLineEdit *Code;
+    QPushButton *pushButton;
+    QLabel *DernierCodeSaisi;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -32,6 +38,15 @@ public:
         MainWindow->resize(800, 600);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
+        Code = new QLineEdit(centralwidget);
+        Code->setObjectName("Code");
+        Code->setGeometry(QRect(300, 140, 113, 24));
+        pushButton = new QPushButton(centralwidget);
+        pushButton->setObjectName("pushButton");
+        pushButton->setGeometry(QRect(290, 210, 141, 24));
+        DernierCodeSaisi = new QLabel(centralwidget);
+        DernierCodeSaisi->setObjectName("DernierCodeSaisi");
+        DernierCodeSaisi->setGeometry(QRect(340, 270, 49, 16));
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");
@@ -49,6 +64,8 @@ public:
     void retranslateUi(QMainWindow *MainWindow)
     {
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "MainWindow", nullptr));
+        pushButton->setText(QCoreApplication::translate("MainWindow", "Sauvegarder", nullptr));
+        DernierCodeSaisi->setText(QCoreApplication::translate("MainWindow", "TextLabel", nullptr));
     } // retranslateUi
 
 };
