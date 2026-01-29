@@ -1,0 +1,9 @@
+# ninja log v6
+9	784	7913819997203260	TP1_QT_2_autogen/timestamp	6479ca274319c5a5
+9	784	7913819997203260	TP1_QT_2_autogen/mocs_compilation.cpp	6479ca274319c5a5
+9	784	7913819997203260	C:/Users/SNIR/Documents/TP1_QT_2/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/TP1_QT_2_autogen/timestamp	6479ca274319c5a5
+9	784	7913819997203260	C:/Users/SNIR/Documents/TP1_QT_2/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/TP1_QT_2_autogen/mocs_compilation.cpp	6479ca274319c5a5
+791	4015	7913819998197878	CMakeFiles/TP1_QT_2.dir/TP1_QT_2_autogen/mocs_compilation.cpp.obj	6e6cdc96a1fceae8
+794	4073	7913819998227813	CMakeFiles/TP1_QT_2.dir/main.cpp.obj	d8475ef40f7a088f
+798	4264	7913819998239219	CMakeFiles/TP1_QT_2.dir/mainwindow.cpp.obj	da04ee279e8b1e36
+4264	4599	7913820032929361	TP1_QT_2.exe	a364e9c5dcb2d7f6
